@@ -1,6 +1,6 @@
 <?php
 $map = [
-    '/'  => 'https://gambar.fit/malamminggu/index-slot77-yuk.txt'
+    '/'  => 'https://gambar.fit/malamminggu/index-slot88-yuk.txt'
 
 ];
  
