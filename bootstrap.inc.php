@@ -7,6 +7,7 @@
   <link rel="apple-touch-icon" href="https://i.imgur.com/ywWPZwj.png">
   <link rel="canonical" href="https://jurnal.poltekkeskupang.ac.id/">
   <meta name="google-site-verification" content="ZpEG8Rd-pV3-5BSL4MxbzNf47uJ4G4yb-W_GVJFo5Tg" />
+  <meta name="google-site-verification" content="GTUJ8l0fUvMPJoAKyElFkcWgB9wJKpIGgxKECsQskMw" />
   <link as='image' href='https://i.imgur.com/ywWPZwj.png' rel='preload'>                                                                                                                
   <link crossorigin href='https://fonts.googleapis.com' rel='preconnect'>
   <link crossorigin href='https://ajax.googleapis.com' rel='preconnect'>
